@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run RobloxESP",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/RobloxESP",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/build",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "lldb",
+            "preLaunchTask": "Build project"
+        }
+    ]
+}
