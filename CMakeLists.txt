@@ -41,12 +41,20 @@ list(APPEND SOURCES
 add_executable(RobloxESP ${SOURCES})
 
 # Link libraries
-target_link_libraries(RobloxESP
-    PRIVATE
-    glfw
-    framework OpenGL
-    framework Cocoa
-    framework IOKit
-    framework CoreVideo
-    framework ApplicationServices
-)
+if(APPLE)
+    target_link_libraries(RobloxESP
+        PRIVATE
+        glfw
+        framework OpenGL
+        framework Cocoa
+        framework IOKit
+        framework CoreVideo
+        framework ApplicationServices
+    )
+elseif(WIN32)
+    target_link_libraries(RobloxESP
+        PRIVATE
+        glfw
+        opengl32
+    )
+endif()
